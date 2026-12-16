@@ -1,6 +1,4 @@
-# Anvesha01901-prog
-My GitHub Profile README
-# Hi, I'm Anvesha Sinha 👋
+# Hi, I'm Anvesha Sinha !!
 
 **B.Tech CSE Student @ Parul University** | **Full-Stack Web Developer (MERN)** | **UI/UX & AI Enthusiast**
 
